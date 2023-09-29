@@ -26,11 +26,36 @@ src/
 |
 |-- Services/                  # ビジネスロジックやサービスクラス
 |
-|-- Resources/                 # 非PHPリソース (例: YAML, JSONファイル等)
 |
-|-- Database/                  # データベース関連のファイル
-|   |-- Migrations/            # マイグレーションファイル
-|   |-- Seeds/                 # シーダーファイル
+|-- public/                     # 公開用ディレクトリ
+|   |-- vendor/                 # パブリッシュされた各テンプレート・プラグインのアセット
+|       |-- templates/
+|           |-- template-name/
+|       |-- plugins/
+|           |-- plugin-name/
+|
+|-- templates/                  # ユーザー作成のテンプレート
+|   |-- template-name/          # 個別テンプレートディレクトリ
+|       |-- assets/             # テンプレート固有のアセット
+|       |-- views/              # テンプレートのビューファイル
+|
+|-- plugins/                    # ユーザー作成のプラグイン
+|   |-- plugin-name/            # 個別プラグインディレクトリ
+|       |-- assets/             # プラグイン固有のアセット
+|       |-- src/                # プラグインのソースコード
+|
+|-- storage/                    # ストレージディレクトリ (ログ、キャッシュなど)
+|-- bootstrap/                  # フレームワークの初期化スクリプト
+|-- config/                     # 設定ファイル
+|-- database/
+|   |-- migrations/
+|   |-- seeds/
+|-- routes/                     # ルート定義
+|-- vendor/                     # Composer依存関係
+|-- .env                        # 環境設定
+|-- artisan                    # Artisanコマンドラインユーティリティ
+|-- composer.json               # Composer依存関係ファイル
+|-- ... (その他のファイル)
 |
 |-- PackageName.php        # パッケージのメインクラス（もしあれば）
 ```
